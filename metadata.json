@@ -1,0 +1,7 @@
+{
+  "name": "斷捨離大師 (DeclutterAI)",
+  "description": "透過 AI 驅動的收納建議與斷捨離策略，改造您的居住空間。上傳任何房間的照片，立即獲得個性化的空間優化建議。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
